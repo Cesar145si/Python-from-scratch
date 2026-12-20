@@ -31,7 +31,7 @@ diccionario_de_gastos={"comida":350, "transporte":120,"gym":80,"salidas":200}
 
 #DAY 9 
 
-categoria_input=input("Dame una categoria: ")
+categoria_input=input("Dame una categoria: ").lower().strip()
 while categoria_input != "salir":
     valor_input=int(input("dame un valor: "))
 
@@ -41,7 +41,7 @@ while categoria_input != "salir":
         diccionario_de_gastos[categoria_input]=valor_input
     x = gestor_de_gastos(diccionario_de_gastos)
     print(x)
-    categoria_input=input("dame una categoria: ")
+    categoria_input=input("dame una categoria: ").lower().strip()
 x = gestor_de_gastos(diccionario_de_gastos)
 print(x)
 
