@@ -33,7 +33,12 @@ diccionario_de_gastos={"comida":350, "transporte":120,"gym":80,"salidas":200}
 
 categoria_input=input("Dame una categoria: ").lower().strip()
 while categoria_input != "salir":
-    valor_input=int(input("dame un valor: "))
+    while True:
+        try:
+            valor_input=int(input("dame un valor: "))
+            break
+        except ValueError:
+            print("Error caracter no valido por facor vuelva a intentarlo")
 
     if categoria_input in diccionario_de_gastos:
         diccionario_de_gastos[categoria_input] += valor_input
